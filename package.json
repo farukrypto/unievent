@@ -1,0 +1,12 @@
+{
+  "name": "unievent-root",
+  "private": true,
+  "scripts": {
+    "dev": "powershell -ExecutionPolicy Bypass -File ./start-dev.ps1",
+    "dev:server": "npm run dev --prefix unievent/server",
+    "dev:client": "npm run dev --prefix unievent/client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
